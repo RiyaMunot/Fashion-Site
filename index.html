@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trümung | Luxury Fashion Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <header class="header">
+      <div class="container">
+        <nav class="nav">
+          <!-- Mobile menu button -->
+          <button class="menu-button" id="menuToggle" aria-label="Toggle menu">
+            <svg
+              class="menu-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg
+              class="close-icon"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              style="display: none"
+            >
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+
+          <!-- Desktop Navigation - Left -->
+          <div class="nav-links">
+            <a href="#" class="nav-link">Shop</a>
+            <a href="#" class="nav-link">Lookbook</a>
+            <a href="#" class="nav-link">About</a>
+          </div>
+
+          <!-- Logo - Center -->
+          <div class="logo">
+            <h1>Trümung</h1>
+          </div>
+
+          <!-- Actions - Right -->
+          <div class="actions">
+            <button class="icon-button" aria-label="Search">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="11" cy="11" r="8"></circle>
+                <path d="m21 21-4.35-4.35"></path>
+              </svg>
+            </button>
+            <button class="icon-button hide-on-mobile" aria-label="Account">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+            </button>
+            <button class="icon-button" aria-label="Shopping bag">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"
+                ></path>
+                <path d="M3 6h18"></path>
+                <path d="M16 10a4 4 0 0 1-8 0"></path>
+              </svg>
+              <span class="cart-badge">0</span>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+          <a href="#" class="mobile-link">Shop</a>
+          <a href="#" class="mobile-link">Lookbook</a>
+          <a href="#" class="mobile-link">About</a>
+          <a href="#" class="mobile-link">Account</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="background-images">
+        <div class="floating-image floating-1">
+          <img src="/fashion-model-elegant-pose.jpg" alt="Fashion" />
+        </div>
+        <div class="floating-image floating-2">
+          <img src="/high-fashion-portrait.jpg" alt="Fashion" />
+        </div>
+        <div class="floating-image floating-3">
+          <img src="/minimal-fashion-clothing.jpg" alt="Fashion" />
+        </div>
+        <div class="floating-image floating-4">
+          <img src="/luxury-accessories.png" alt="Fashion" />
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-content">
+          <p class="hero-subtitle">New Releases <span>—</span> Curated By</p>
+          <h2 class="hero-title">Martin Schleifer</h2>
+          <a href="#products" class="hero-cta">Shop Collection</a>
+        </div>
+      </div>
+
+      <div class="grid-overlay"></div>
+    </section>
+
+    <!-- Product Grid Section -->
+    <section id="products" class="product-section">
+      <div class="container">
+        <div class="product-header">
+          <div class="product-header-text">
+            <span class="product-label">Limited Edition</span>
+            <h3 class="product-title">New Arrivals</h3>
+          </div>
+          <p class="product-description">
+            A curated selection of silhouettes that define modern architecture
+            through fabric.
+          </p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/minimalist-black-overcoat-fashion.jpg"
+                alt="Minimalist Overcoat"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Minimalist Overcoat</h4>
+                <p class="product-price">$1,200</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 2 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/modern-sculptural-black-shoes.jpg"
+                alt="Sculptural Footwear"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Sculptural Footwear</h4>
+                <p class="product-price">$875</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 3 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/luxury-structured-leather-tote-bag.jpg"
+                alt="Structured Tote"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Structured Tote</h4>
+                <p class="product-price">$950</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 4 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/elegant-silk-black-dress.jpg"
+                alt="Silk Drapery Dress"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Silk Drapery Dress</h4>
+                <p class="product-price">$1,450</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 5 -->
+          <div class="product">
+            <div class="product-image">
+              <img src="/cashmere-minimalist-sweater.jpg" alt="Cashmere Knit" />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Cashmere Knit</h4>
+                <p class="product-price">$780</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 6 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/designer-leather-ankle-boots.jpg"
+                alt="Leather Ankle Boots"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Leather Ankle Boots</h4>
+                <p class="product-price">$1,100</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 7 -->
+          <div class="product">
+            <div class="product-image">
+              <img src="/tailored-wool-blazer-black.jpg" alt="Wool Blazer" />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Wool Blazer</h4>
+                <p class="product-price">$1,350</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <!-- Product 8 -->
+          <div class="product">
+            <div class="product-image">
+              <img
+                src="/designer-chain-crossbody-bag.jpg"
+                alt="Chain Crossbody"
+              />
+            </div>
+            <div class="product-info">
+              <div class="product-text">
+                <h4 class="product-name">Chain Crossbody</h4>
+                <p class="product-price">$820</p>
+              </div>
+              <button class="add-button" aria-label="Add to cart">
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection Section -->
+    <section class="featured-section">
+      <div class="container">
+        <div class="featured-grid">
+          <div class="featured-text">
+            <div class="featured-content">
+              <span class="collection-number">Collection No. 001</span>
+              <h2 class="featured-title">MIDNIGHT<br />CHRONICLES</h2>
+              <p class="featured-description">
+                Exploring the interplay between darkness and form. This
+                collection features hand-woven textures and obsidian dyes,
+                celebrating the elegance of minimalism.
+              </p>
+              <button class="featured-button">Explore Story</button>
+            </div>
+          </div>
+
+          <div class="featured-images">
+            <div class="main-image">
+              <img
+                src="/luxury-fashion-collection-dark-minimalist.jpg"
+                alt="Midnight Chronicles Collection"
+              />
+            </div>
+
+            <div class="accent-image">
+              <div class="inner-image">
+                <img src="/fashion-texture-detail.jpg" alt="Texture detail" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-content">
+            <h3 class="about-title">Dedicated to<br />Creativity & Growth</h3>
+            <p class="about-description">
+              Trümung is a creative hub where brands and people come to define
+              who they are, sharpen their vision, and carve out what's next. We
+              believe in the power of authentic expression through carefully
+              curated fashion.
+            </p>
+            <div class="about-cta">
+              <a href="#" class="about-link">Read our manifesto</a>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <img
+              src="/fashion-design-studio-creative-workspace.jpg"
+              alt="Our Studio"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- Brand -->
+          <div class="footer-brand">
+            <h2 class="brand-name">Trümung</h2>
+            <p class="copyright">© 2025 All Rights Reserved.</p>
+          </div>
+
+          <!-- Links -->
+          <div class="footer-links">
+            <div class="link-column">
+              <span class="link-title">Support</span>
+              <a href="#" class="footer-link">Shipping</a>
+              <a href="#" class="footer-link">Returns</a>
+              <a href="#" class="footer-link">Contact</a>
+            </div>
+            <div class="link-column">
+              <span class="link-title">Follow</span>
+              <a href="#" class="footer-link">Instagram</a>
+              <a href="#" class="footer-link">Pinterest</a>
+              <a href="#" class="footer-link">Twitter</a>
+            </div>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <span class="newsletter-title">Join Newsletter</span>
+            <form class="newsletter-form">
+              <input
+                type="email"
+                placeholder="EMAIL ADDRESS"
+                class="newsletter-input"
+                aria-label="Email address"
+              />
+              <button type="submit" class="newsletter-button">Submit</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
